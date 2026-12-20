@@ -3,6 +3,6 @@
   "name": "hamperia-gifts",
   "compatibility_date": "2026-12-20",
   "assets": {
-    "directory": "./"
+    "directory": "./hamperia_website"
   }
 }
